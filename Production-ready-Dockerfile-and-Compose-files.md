@@ -1,2 +1,6 @@
 1. If our Dockerfile contains the compile or build steps to create the application executables for execution, those source code artifacts used to create the executable need not be there in a production images. The production image just requires application executable not your source code, for this we can use _**multistage Dockerfile**_ which reduces the image size too. Our moto is to create a production ready image with the runtime and the executables alone.
-2. 
+2. Removing any bind mounts, so that code stays inside the container and can’t be changed from outside
+3. Binding to different ports on the host
+Setting environment variables differently, such as reducing the verbosity of logging, or to specify settings for external services such as an email server
+Specifying a restart policy like restart: always to avoid downtime
+Adding extra services such as a log aggregator
