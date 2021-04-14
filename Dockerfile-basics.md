@@ -6,11 +6,11 @@ In most cases if you’re using a URL, you’re downloading a zip file and are t
 A valid use case for ADD is when you want to extract a local tar file into a specific directory in your Docker image. This is exactly what the Alpine image does with 
 ADD rootfs.tar.gz /.
 
-The **EXPOSE ** instruction informs Docker that the container listens on the specified network ports at runtime. EXPOSE does not make the ports of the container accessible to the host. The EXPOSE instruction makes it available only for inter-container communication.
+The ** EXPOSE ** instruction informs Docker that the container listens on the specified network ports at runtime. EXPOSE does not make the ports of the container accessible to the host. The EXPOSE instruction makes it available only for inter-container communication.
 
-The **WORKDIR ** instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions in side the container image. 
+The ** WORKDIR ** instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions in side the container image. 
 
-Both **CMD ** and **ENTRYPOINT ** instructions define what command gets executed when running a container. There are few rules that describe their co-operation.
+Both ** CMD ** and ** ENTRYPOINT ** instructions define what command gets executed when running a container. There are few rules that describe their co-operation.
 
 1. Dockerfile should specify at least one of CMD or ENTRYPOINT commands.
 2. ENTRYPOINT should be defined when using the container as an executable.
